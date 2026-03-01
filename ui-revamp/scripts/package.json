@@ -1,0 +1,13 @@
+{
+  "name": "ui-revamp-scripts",
+  "version": "1.0.0",
+  "description": "Audit scripts for UI Revamp skill",
+  "scripts": {
+    "audit": "node audit.js",
+    "report": "node report.js"
+  },
+  "bin": {
+    "ui-audit": "./audit.js",
+    "ui-report": "./report.js"
+  }
+}
